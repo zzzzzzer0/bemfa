@@ -1,0 +1,18 @@
+{
+  "domain": "bemfa",
+  "name": "Bemfa",
+  "codeowners": [
+    "@zzzer",
+    "@larry-wong"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/zzzer/bemfa",
+  "homekit": {},
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/zzzer/bemfa/issues",
+  "requirements": ["paho-mqtt==2.1.0"],
+  "ssdp": [],
+  "version": "1.5.0",
+  "zeroconf": []
+}
