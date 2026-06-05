@@ -29,9 +29,9 @@
 
 ### HACS 安装（推荐）
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=zzzer&repository=bemfa)
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=zzzzzzer0&repository=bemfa)
 
-或手动添加：HACS → 集成 → 右上角菜单 → 自定义存储库 → 填入 `https://github.com/zzzer/bemfa`，类型选择「集成」。
+或手动添加：HACS → 集成 → 右上角菜单 → 自定义存储库 → 填入 `https://github.com/zzzzzzer0/bemfa`，类型选择「集成」。
 
 ### 手动安装
 
@@ -39,7 +39,7 @@
 
 ```bash
 cd /path/to/your/ha-config
-git clone https://github.com/zzzer/bemfa.git /tmp/bemfa
+git clone https://github.com/zzzzzzer0/bemfa.git /tmp/bemfa
 cp -r /tmp/bemfa/custom_components/bemfa custom_components/
 rm -rf /tmp/bemfa
 ```
